@@ -2,8 +2,8 @@
 
 MediKiosk uses two independent dashboards with one central backend and one Firestore database.
 
-- Patient dashboard: http://localhost:3000
-- Doctor dashboard: http://localhost:3001
+- Patient dashboard: [http://localhost:3000] (https://medikiosk-0563.onrender.com/dashboard)
+- Doctor dashboard: [http://localhost:3001] (https://medikiosk-0563.onrender.com/doctor-app/)
 - Unified backend: http://localhost:5000
 
 ## Run
